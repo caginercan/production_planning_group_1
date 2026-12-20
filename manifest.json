@@ -1476,13 +1476,16 @@
   },
   "files": {
     "app.R": {
-      "checksum": "57005773618261a1a88f70ea86fbebfc"
+      "checksum": "e208d860345216185f4b52e12ad63503"
+    },
+    "R/forecasting.R": {
+      "checksum": "58f60d10caf467f8808af20513b44629"
     },
     "R/learning_curve.R": {
       "checksum": "9b20a6e9c563a628f70a59d1d89a1f05"
     },
     "R/moving_average.R": {
-      "checksum": "ae7253a5fe9569e0d37a1507cead16e1"
+      "checksum": "d9b073ef7aac69b98640e03f54d89ab3"
     },
     "README.md": {
       "checksum": "b080e1275a9fc5c9523dcc678507e8ef"
